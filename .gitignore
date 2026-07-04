@@ -1,0 +1,27 @@
+# dependências
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# builds
+frontend/dist/
+dist/
+
+# variáveis de ambiente (o .env.example continua versionado)
+.env
+backend/.env
+frontend/.env
+*.local
+
+# artefatos / temporários
+backend.zip
+frontend/vite.config.js.timestamp-*
+.vite/
+
+# logs
+*.log
+
+# SO / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+services:
+  app:
+    build:
+      context: .
+    image: nexti-poker
+    # Variáveis de runtime do backend vêm do backend/.env que você já tem.
+    env_file:
+      - ./backend/.env
+    # Sobrescreve o necessário para o modo container (tem precedência sobre o env_file).
+    environment:
+      NODE_ENV: production
+      PORT: 3001
+    ports:
+      - "127.0.0.1:3001:3001"
+    restart: unless-stopped

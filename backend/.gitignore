@@ -1,0 +1,22 @@
+# dependências
+node_modules/
+
+# variáveis de ambiente (mantém o .env.example versionado)
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# runtime / testes
+coverage/
+*.pid
+*.seed
+
+# editor / SO
+.vscode/
+.idea/
+.DS_Store
